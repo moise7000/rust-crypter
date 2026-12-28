@@ -2,6 +2,13 @@
 
 Crypter written in pure rust.
 
+## How to use 
+> Not implemented yet
+
+```
+./crypter --pack myfile.exe --output mycryptedfile.exe
+```
+
 ## Purpose 
 The first main objective is to write a calssical crypter in pure rust: 
 - encryption of the payload
