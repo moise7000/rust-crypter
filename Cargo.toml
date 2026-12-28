@@ -4,3 +4,8 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+clap = { version = "4.6.10", features = ["derive"] }
+thiserror = "2.0.21"
+aes = "0.9.4"
+generic-array = "1.4.5"
+rand = "0.10.5"
